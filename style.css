@@ -1,0 +1,64 @@
+body{text-align: center;display: flex;justify-content: center;align-items: center;flex-direction: column; background-color: rgb(18, 169, 139);border: 3px ;gap: 20px;height:100vh;}
+.mainbox{
+    text-align: center; height: 500px;width: 500px;display:grid;grid-template-columns: 1fr 1fr 1fr;
+}
+.b1,.b4,.b2,.b5{border-bottom: 4px solid black;border-right:4px solid black ;border-top:  rgb(18, 169, 139) 4px solid;border-left: 4px solid  rgb(18, 169, 139);}
+.b7,.b8{
+    border-right: black solid 4px ;border-bottom: 4px solid  rgb(18, 169, 139);border-left: solid 4px  rgb(18, 169, 139)
+}
+.b3,.b6{border-bottom: 4px solid black;border-right: 4px solid  rgb(18, 169, 139); border-top:  4px solid  rgb(18, 169, 139);}
+.b9{border-right: 4px solid  rgb(18, 169, 139);border-bottom: 4px solid  rgb(18, 169, 139);}
+.btn{
+    background-color: rgb(18, 169, 139);;font-size: 400%;color: brown;
+}
+
+.win{
+    font-size: 400%;color: red;
+}
+.box{display: flex;justify-content: space-around;align-items: center;margin: 50px;}
+.box .player1,.box .player2{
+    margin: 50px;
+    padding: 0px;
+    border: 1px solid black;background-color: rgb(17, 225, 169);border-radius: 10px;
+}
+@keyframes change{
+    0%{
+        background-color: rgb(18, 209, 243);font-size: 100%; border-top: 3px solid rgb(23, 55, 234);border-bottom:3px solid rgb(23, 55, 234) ;
+        border-left: 3px solid rgb(228, 9, 244);border-right: 3px solid rgb(228, 9, 244);
+    }
+    50%{background-color: rgb(32, 91, 254);font-size: 140%;
+    border-top: 3px solid rgb(228, 9, 244);border-bottom:3px solid rgb(228, 9, 244) ;
+        border-left: 3px solid rgb(23, 55, 234);border-right: 3px solid rgb(23, 55, 234)}
+    100%{background-color:rgb(18, 209, 243) ;font-size: 100%;
+        border-top: 3px solid rgb(23, 55, 234);border-bottom:3px solid rgb(23, 55, 234) ;
+        border-left: 3px solid rgb(228, 9, 244);border-right: 3px solid rgb(228, 9, 244)
+    
+    }
+}
+.hide{display: none;}
+.ch{animation: change 2s 0s infinite linear;font-size: 300%;}
+
+.msg button{
+    background-color: black;color: white;
+}
+.resetbtn{background-color: black; color: white;width: 16vmax;height: 4cqb;font-size: 150%;margin-top: ;}
+.mainbox{position: static;}
+.msg{
+    border: 3px  ;
+}
+.heading{border:  3px ;}
+.box{
+    width: 100%;height: 600px;border: 3px ;gap :20px;
+}
+.player{border: 3px ;width: 300px;height: 150px;}
+
+@media(max-width:500px){
+    body{;height: 100vh;width: 100vw;display: flex;flex-direction: column;}
+    *{margin: 0;padding: 0;}
+    .box{display: flex;flex-direction: column;;}
+    .mainbox{width: 100%;height: 60vh;;}
+    .heading{position: fixed;top: 0;font-size: 70%;}
+    .msg{margin-top: 200%;}
+    .hide{display: none;}
+    .resetbtn{font-size: 50%;}
+}
